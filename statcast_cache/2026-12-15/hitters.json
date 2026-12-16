@@ -37,7 +37,7 @@
       "sweetSpotRate": 25.0,
       "teamAbbr": "ARI",
       "whiffRate": 29.6,
-      "xBA": 0.141,
+      "xBA": 0.142,
       "xSLG": 0.192,
       "xwOBA": 0.187,
       "zoneContactRate": 85.3
@@ -3676,7 +3676,7 @@
       "teamAbbr": "TOR",
       "whiffRate": 22.4,
       "xBA": 0.245,
-      "xSLG": 0.423,
+      "xSLG": 0.422,
       "xwOBA": 0.291,
       "zoneContactRate": 83.3
     },
@@ -5752,7 +5752,7 @@
       "sweetSpotRate": 20.5,
       "teamAbbr": "LAA",
       "whiffRate": 40.6,
-      "xBA": 0.172,
+      "xBA": 0.171,
       "xSLG": 0.232,
       "xwOBA": 0.21,
       "zoneContactRate": 71.4
@@ -7082,7 +7082,7 @@
       "whiffRate": 21.4,
       "xBA": 0.224,
       "xSLG": 0.307,
-      "xwOBA": 0.23,
+      "xwOBA": 0.229,
       "zoneContactRate": 77.8
     },
     {
@@ -9332,7 +9332,7 @@
       "teamAbbr": "KC",
       "whiffRate": 46.7,
       "xBA": 0.089,
-      "xSLG": 0.105,
+      "xSLG": 0.104,
       "xwOBA": 0.125,
       "zoneContactRate": 75.0
     },
@@ -13774,8 +13774,8 @@
   ],
   "metadata": {
     "cacheSource": "backend/statcast_sync.py",
-    "createdAtEpochMs": 1797323836388,
-    "generatedAtUtc": "2026-12-15T08:37:16.388854+00:00",
+    "createdAtEpochMs": 1797397265352,
+    "generatedAtUtc": "2026-12-16T05:01:05.352397+00:00",
     "rowCount": 662,
     "season": 2026,
     "slateDate": "2026-12-15",

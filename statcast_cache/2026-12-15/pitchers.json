@@ -1,8 +1,8 @@
 {
   "metadata": {
     "cacheSource": "backend/statcast_sync.py",
-    "createdAtEpochMs": 1797323836388,
-    "generatedAtUtc": "2026-12-15T08:37:16.388854+00:00",
+    "createdAtEpochMs": 1797397265352,
+    "generatedAtUtc": "2026-12-16T05:01:05.352397+00:00",
     "rowCount": 868,
     "season": 2026,
     "slateDate": "2026-12-15",
@@ -581,7 +581,7 @@
       "playerName": "Enrique Hernández",
       "season": 2026,
       "slateDate": "2026-12-15",
-      "xBAAllowed": 0.217,
+      "xBAAllowed": 0.216,
       "xSLGAllowed": 0.52,
       "xwOBAAllowed": 0.306
     },
@@ -4486,7 +4486,7 @@
       "teamAbbr": "CWS",
       "whiffRate": 23.1,
       "xBAAllowed": 0.235,
-      "xSLGAllowed": 0.331,
+      "xSLGAllowed": 0.332,
       "xwOBAAllowed": 0.277
     },
     {
@@ -5928,8 +5928,8 @@
       "playerName": "Josh Rojas",
       "season": 2026,
       "slateDate": "2026-12-15",
-      "xBAAllowed": 0.338,
-      "xSLGAllowed": 0.398,
+      "xBAAllowed": 0.337,
+      "xSLGAllowed": 0.399,
       "xwOBAAllowed": 0.319
     },
     {
@@ -8039,7 +8039,7 @@
       "slateDate": "2026-12-15",
       "teamAbbr": "STL",
       "whiffRate": 26.8,
-      "xBAAllowed": 0.256,
+      "xBAAllowed": 0.257,
       "xSLGAllowed": 0.406,
       "xwOBAAllowed": 0.34
     },
@@ -9099,7 +9099,7 @@
       "slateDate": "2026-12-15",
       "teamAbbr": "PHI",
       "whiffRate": 22.2,
-      "xBAAllowed": 0.456,
+      "xBAAllowed": 0.455,
       "xSLGAllowed": 0.735,
       "xwOBAAllowed": 0.534
     },
@@ -14285,7 +14285,7 @@
       "slateDate": "2026-12-15",
       "teamAbbr": "COL",
       "whiffRate": 25.4,
-      "xBAAllowed": 0.229,
+      "xBAAllowed": 0.228,
       "xSLGAllowed": 0.417,
       "xwOBAAllowed": 0.325
     },
@@ -14319,7 +14319,7 @@
       "slateDate": "2026-12-15",
       "teamAbbr": "LAA",
       "whiffRate": 29.8,
-      "xBAAllowed": 0.253,
+      "xBAAllowed": 0.252,
       "xSLGAllowed": 0.401,
       "xwOBAAllowed": 0.328
     },
