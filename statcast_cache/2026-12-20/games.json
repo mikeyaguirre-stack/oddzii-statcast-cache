@@ -1,0 +1,15 @@
+{
+  "games": [],
+  "metadata": {
+    "cacheSource": "backend/statcast_sync.py",
+    "createdAtEpochMs": 1797782812141,
+    "generatedAtUtc": "2026-12-20T16:06:52.141111+00:00",
+    "rowCount": 0,
+    "season": 2026,
+    "slateDate": "2026-12-20",
+    "source": "MLB Stats API schedule + pybaseball Statcast ingestion",
+    "statcastPrimary": "pybaseball",
+    "statcastSupplemental": "Baseball Savant CSV endpoints for unsupported raw fields",
+    "syncStatus": "loaded"
+  }
+}
